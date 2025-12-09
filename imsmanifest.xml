@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6NT25tmvqDj" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Module 3 Lesson 2 – Communication Styles for Stronger Collaboration</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Module_3_Lesson_2_–_Communication_Styles_for_Stronger_Collaboration_ORG">
+    <organization identifier="Module_3_Lesson_2_–_Communication_Styles_for_Stronger_Collaboration_ORG">
+      <title>Module 3 Lesson 2 – Communication Styles for Stronger Collaboration</title>
+      <item identifier="Module_3_Lesson_2_–_Mastering_Communication_Styles_for_Better_Team_Collaboration_SCO" isvisible="true" identifierref="__6NT25tmvqDj_RES">
+        <title>Module 3 Lesson 2 – Communication Styles for Stronger Collaboration</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6NT25tmvqDj_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5Z9qlrcq8AR.png" />
+      <file href="mobile/5eQRHWfeXXo.png" />
+      <file href="story_content/video_5WGqGZnuyW7_5_56_1300x730.mp4" />
+      <file href="mobile/poster_6kAyswUFBJc_video_5WGqGZnuyW7_5_56_1300x730.jpg" />
+      <file href="mobile/5plJ9WW1a9C.png" />
+      <file href="story_content/video_6KlwSpzJBbX_5_56_1002x564.mp4" />
+      <file href="mobile/poster_5VgksbjjGHX_video_6KlwSpzJBbX_5_56_1002x564.jpg" />
+      <file href="story_content/video_5m5LBu6mjrZ_5_56_1002x564.mp4" />
+      <file href="mobile/poster_5j99lq6ajWy_video_5m5LBu6mjrZ_5_56_1002x564.jpg" />
+      <file href="story_content/video_6X2zeHMqrd6_5_56_1002x564.mp4" />
+      <file href="mobile/poster_5YGb3OAzFPF_video_6X2zeHMqrd6_5_56_1002x564.jpg" />
+      <file href="mobile/6hpIwegvrVU.png" />
+      <file href="mobile/5xjctA3KnH3.png" />
+      <file href="mobile/5xjctA3KnH3_B-10.png" />
+      <file href="mobile/5qXRiD9QAn4.png" />
+      <file href="mobile/5qXRiD9QAn4_B-10.png" />
+      <file href="mobile/5yYGMZEooAr.png" />
+      <file href="mobile/5yYGMZEooAr_B-10.png" />
+      <file href="mobile/5iPnDp94HCN.png" />
+      <file href="mobile/5iPnDp94HCN_B-10.png" />
+      <file href="mobile/5iZ0fGFLHXK.png" />
+      <file href="mobile/5kDBYbBsQ67.png" />
+      <file href="mobile/6mPhaDHsgNn.png" />
+      <file href="mobile/62tUgZp5Ejd.png" />
+      <file href="story_content/video_66LJhKWgG2n_5_56_1330x748.mp4" />
+      <file href="mobile/poster_6GH4cq9Yl66_video_66LJhKWgG2n_5_56_1330x748.jpg" />
+      <file href="story_content/video_5nqHYU1hPE2_5_56_1330x748.mp4" />
+      <file href="mobile/poster_5lP5alPtqZG_video_5nqHYU1hPE2_5_56_1330x748.jpg" />
+      <file href="mobile/5iwMKL7nB5o.png" />
+      <file href="mobile/5qJnaDRQ51n.png" />
+      <file href="story_content/video_5a9hl2NjO8K_5_56_1330x748.mp4" />
+      <file href="mobile/poster_6C53uY0DVBj_video_5a9hl2NjO8K_5_56_1330x748.jpg" />
+      <file href="story_content/video_6Kvtic7us9R_5_56_1336x752.mp4" />
+      <file href="mobile/poster_6Qso3brpECq_video_6Kvtic7us9R_5_56_1336x752.jpg" />
+      <file href="story_content/video_6hHIH46meYC_5_56_1336x752.mp4" />
+      <file href="mobile/poster_5XtiVknf3ev_video_6hHIH46meYC_5_56_1336x752.jpg" />
+      <file href="mobile/6W0KSQFwRYa.png" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="story_content/external_files/Communication_Styles_Summary_Reflection.pdf" />
+      <file href="mobile/txt__default_6GMjf763pdU.png" />
+      <file href="mobile/txt__default_6peWKfQ7tiR.png" />
+      <file href="mobile/txt__default_682cBovrxG6.png" />
+      <file href="mobile/txt__default_5mbILTc4UCl.png" />
+      <file href="mobile/txt__default_6n2pDQWYual.png" />
+      <file href="mobile/txt__default_5mHgPWDsW7w.png" />
+      <file href="mobile/txt__default_5q2dvqmHr6z.png" />
+      <file href="mobile/txt__default_6XP7SyrGDKS.png" />
+      <file href="mobile/txt__default_5alqC2N7TsW.png" />
+      <file href="mobile/txt__default_6KIBfW51waG.png" />
+      <file href="mobile/txt__default_6YLdrTDaGPH.png" />
+      <file href="mobile/txt__default_5WjFKaG6BDP.png" />
+      <file href="mobile/txt__default_6oqTwyL8wbV.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5m1Txcv2Puw.js" />
+      <file href="html5/data/js/5pm0addQOP4.js" />
+      <file href="html5/data/js/5WI6tk5VFYI.js" />
+      <file href="html5/data/js/61cL3DoYEMs.js" />
+      <file href="html5/data/js/6d3mOB4YuXZ.js" />
+      <file href="html5/data/js/6gBtyLiD1Pe.js" />
+      <file href="html5/data/js/6GZ6uPWihGH.js" />
+      <file href="html5/data/js/6h40H0Za8C6.js" />
+      <file href="html5/data/js/6JJykCiotVy.js" />
+      <file href="html5/data/js/6MyGcJcfzqh.js" />
+      <file href="html5/data/js/6o44BaorcTF.js" />
+      <file href="html5/data/js/6QLH7Ocsq0Y.js" />
+      <file href="html5/data/js/6Vd8z9ESxny.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
